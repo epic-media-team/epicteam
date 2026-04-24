@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "SMAI": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://services.leadconnectorhq.com/mcp/",
+        "--header",
+        "Authorization: Bearer pit-b2c9d66d-51ff-4098-8081-7247bb9a5c44",
+        "--header",
+        "locationId: iunBLWtvwXGJqcUoci06"
+      ]
+    }
+  }
+}
